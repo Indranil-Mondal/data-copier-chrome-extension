@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Data Copier",
+  "version": "1.0",
+  "author": "Your Name",
+  "homepage_url": "https://github.com/Indranil-Mondal",
+  "description": "Copy unlimited fields from Source to Target tabs automatically. Once Mapped it will remember the fields for future use.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Data Copier"
+  }
+}

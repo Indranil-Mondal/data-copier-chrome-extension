@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Multi-Field Copier</h2>
+    
+    <div class="status-box" id="clipboardStatus">
+      Clipboard: <span id="clipState">Empty</span>
+      <!-- New Clear Button added here -->
+      <button id="btnClearClipboard" class="btn-clear" style="display: none;">Clear</button>
+    </div>
+
+    <!-- Source Controls -->
+    <div class="section">
+      <h3>Source Configuration</h3>
+      <div class="info-text" id="sourceCount">Fields Configured: 0</div>
+      <button id="btnPickSource" class="btn secondary">Record Source Fields</button>
+      <button id="btnCopy" class="btn primary">Copy All Data</button>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Target Controls -->
+    <div class="section">
+      <h3>Target Configuration</h3>
+      <div class="info-text" id="targetCount">Fields Configured: 0</div>
+      <button id="btnPickTarget" class="btn secondary">Record Target Fields</button>
+      <button id="btnPaste" class="btn primary">Paste All Data</button>
+    </div>
+
+    <div class="footer">
+      <button id="btnReset" class="btn text-only">Reset Config for this Domain</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
